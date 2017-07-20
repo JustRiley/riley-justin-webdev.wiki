@@ -2,22 +2,22 @@
 
 Domain Objects:
 •	Book
-	Relationships:
+Relationships:
 1.	Many books can be in a read list/wish list
 2.	Book can 1 or more authors
   
 •	Already read list (Recommended list)
-	Relationships:
+Relationships:
 1.	Read list can contain several books
 2.	Read list can contain several authors
   
 •	Want to read list (Wish list)
-	Relationships:
+Relationships:
 1.	Wish list can contain many books
 2.	Wish list can have multiple authors
   
 •	Author
-	Relationships:
+Relationships:
 1.	Author can write many books
 2.	Author can be in many wish lists
 
@@ -33,7 +33,7 @@ Relations with other users:
 1.	Can follow other readers to see what they read
 2.	Can give recommendations to others
  
-		Relations with domain objects:
+Relations with domain objects:
 1.	Reader can have a read list
 2.	Reader can have a wish list 
 
@@ -47,22 +47,24 @@ Use cases/Goals:
 
 Relations with other users:
 1.	Can create a class of multiple students
-2.	Can follow other teachers
-		Relations with domain objects:
+2.	Can follow other teachers 
+
+Relations with domain objects:
 1.	Can have a to read list with many books
 2.	Can have a bonus reading/wish list with many books/authors 
 
-•	Student
+•	Student 
+
 Use cases/Goals:
 1.	Provide motivation to continue reading
 2.	Competition without class to read the most
 3.	Find recommendations based on other student's choices 
 
-	Relations with other users:
+Relations with other users:
 1.	Can be a student of a teacher
 2.	Can follow other students 
 
 
-	Relationship with domain objects:
+Relationship with domain objects:
 1.	Have a list of books to read
 2.	Have a list of books already read
