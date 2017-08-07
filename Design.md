@@ -1,1 +1,1 @@
-[UML](https://riley-justin-webdev.herokuapp.com/uml.pdf)
+![UML](https://github.com/JustRiley/riley-justin-webdev/blob/master/public/uml.pdf)
