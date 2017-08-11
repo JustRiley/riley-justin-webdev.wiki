@@ -3,7 +3,7 @@ Can friend users by entering there username from the profile page. To test:
 2. on one account add the other and refresh to see their name on the page
 
 Can add books by entering there ISBN number:
-Follow the path and add ISBN numbers
+Follow the path and add ISBN numbers:
 Here are some sample numbers:
 6028579548
 0781764335
